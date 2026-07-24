@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>정보 — 마곡 하이퍼블릭 시간대 선택 | 이용 조건 및 핵심 기준</title>
+    <meta name="description" content="마곡 하이퍼블릭의 예약 가능 시간, 실사용 시간, 이용 조건 등 예약 전 반드시 확인해야 할 실질적 정보를 토대로 시간대를 선택하는 방법을 안내합니다.">
+    <meta name="keywords" content="마곡 하이퍼블릭 시간대, 하이퍼블릭 예약 정보, 이용 시간 조건, 마곡 스페이스 예약">
+    <link rel="canonical" href="https://magok-hyperpublic-note-info.pub-jongno-pro.xyz">
+    <!-- Open Graph -->
+    <meta property="og:title" content="정보 — 마곡 하이퍼블릭 시간대 선택: 숫자로 읽는 이용 조건">
+    <meta property="og:description" content="예약 가능 시간, 체크인/아웃, 추가 시간 발생 조건 등 마곡 하이퍼블릭의 시간대 선택에 영향을 미치는 핵심 데이터를 정리했습니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://magok-hyperpublic-note-info.pub-jongno-pro.xyz">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=630&fit=crop">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="Magok Hyperpublic Note">
+    <style>
+        /* Reset & Base */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --color-bg: #ffffff;
+            --color-text: #1a1a1a;
+            --color-muted: #666666;
+            --color-border: #e0e0e0;
+            --color-accent: #000000;
+            --color-accent-soft: #f5f5f5;
+            --font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-family-mono: 'SF Mono', 'Consolas', 'Liberation Mono', monospace;
+            --space-1: 0.25rem;
+            --space-2: 0.5rem;
+            --space-3: 0.75rem;
+            --space-4: 1rem;
+            --space-5: 1.25rem;
+            --space-6: 1.5rem;
+            --space-8: 2rem;
+            --space-10: 2.5rem;
+            --space-12: 3rem;
+            --space-16: 4rem;
+            --space-20: 5rem;
+            --space-24: 6rem;
+            --max-width: 1200px;
+        }
+        body {
+            font-family: var(--font-family-sans);
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Typography Scale */
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: var(--space-4);
+        }
+        h2 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: var(--space-3);
+        }
+        h3 {
+            font-size: clamp(1.2rem, 2vw, 1.5rem);
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: var(--space-2);
+        }
+        p {
+            font-size: 1rem;
+            margin-bottom: var(--space-4);
+            color: var(--color-text);
+        }
+        small {
+            font-size: 0.875rem;
+            color: var(--color-muted);
+        }
+        /* Layout */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: var(--space-6);
+            padding-right: var(--space-6);
+        }
+        header {
+            border-bottom: 1px solid var(--color-border);
+            padding: var(--space-4) 0;
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .site-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            text-decoration: none;
+            color: var(--color-text);
+            letter-spacing: -0.02em;
+        }
+        /* Navigation */
+        .nav {
+            display: flex;
+            gap: var(--space-6);
+        }
+        .nav a {
+            font-size: 0.875rem;
+            text-decoration: none;
+            color: var(--color-muted);
+            transition: color 0.2s;
+            font-weight: 500;
+        }
+        .nav a:hover {
+            color: var(--color-accent);
+        }
+        .nav a[aria-current="page"] {
+            color: var(--color-accent);
+            font-weight: 600;
+        }
+        /* Page Hero */
+        .page-hero {
+            padding: var(--space-16) 0 var(--space-12);
+            border-bottom: 1px solid var(--color-border);
+        }
+        .page-hero .lead {
+            font-size: 1.25rem;
+            max-width: 800px;
+            color: var(--color-muted);
+        }
+        /* Content Section */
+        .content-section {
+            padding: var(--space-16) 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-8);
+            margin-top: var(--space-8);
+        }
+        .card {
+            padding: var(--space-8);
+            border: 1px solid var(--color-border);
+            background: var(--color-accent-soft);
+        }
+        .card-header {
+            display: flex;
+            align-items: baseline;
+            gap: var(--space-3);
+            margin-bottom: var(--space-4);
+        }
+        .card-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--color-accent);
+            font-family: var(--font-family-mono);
+        }
+        .card h3 {
+            margin-bottom: 0;
+        }
+        .card p {
+            font-size: 0.9375rem;
+        }
+        /* FAQ */
+        .faq-list {
+            list-style: none;
+            margin-top: var(--space-8);
+        }
+        .faq-item {
+            padding: var(--space-6) 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-question {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: var(--space-3);
+            display: flex;
+            gap: var(--space-3);
+            align-items: flex-start;
+        }
+        .faq-answer {
+            padding-left: calc(1.5rem + var(--space-3));
+            color: var(--color-muted);
+        }
+        /* Footer */
+        footer {
+            padding: var(--space-16) 0;
+            text-align: center;
+            color: var(--color-muted);
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav {
+                display: none;
+            }
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+            .faq-question {
+                flex-direction: column;
+                gap: var(--space-2);
+            }
+            .faq-answer {
+                padding-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="site-title">Magok Hyperpublic Note</a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="#">이용 안내</a>
+                <a href="#">예약 조건</a>
+                <a href="#" aria-current="page">시간대 분석</a>
+                <a href="#">이용 후기</a>
+                <a href="#">자주 묻는 질문</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>정보: 숫자와 조건으로 읽는 마곡 하이퍼블릭</h1>
+                <p class="lead">데이터와 규칙에 근거하지 않은 시간대 선택은 비용과 시간의双重 손실을 초래합니다. 마곡 하이퍼블릭의 실질적 이용 정보는 다음과 같이 정리되어 있습니다.</p>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="container">
+                <h2>핵심 이용 정보 데이터</h2>
+                <p>아래의 숫자는 '가능한 시간'이 아닌 '실사용할 수 있는 시간'의 기준을 의미합니다. 모든 예약 전에 확인해야 합니다.</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-number">01</span>
+                            <h3>기본 운영 시간</h3>
+                        </div>
+                        <p><strong>평일 09:00 - 22:00</strong>입니다. 22시 이후 이용 시 시간당 추가 요금이 발생하며, 23시 이후는 별도 협의 없이는 불가합니다. 주말 및 공휴일은 10:00 - 20:00으로 운영 시간이 축소됩니다.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-number">02</span>
+                            <h3>실사용 시간 산정</h3>
+                        </div>
+                        <p><strong>예약 시간 30분 전부터 정산 기준이 시작됩니다.</strong> 예를 들어 14시 예약 시 13:30부터 실사용 시간 카운트가 진행됩니다. 입실/퇴실 시간을 고려한 여유 있는 스케줄 계산이 필수적입니다.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-number">03</span>
+                            <h3>최소/최대 예약 단위</h3>
+                        </div>
+                        <p>최소 예약은 <strong>2시간</strong>부터 가능하며, 1시간 단위로 추가 가능합니다. 장기 대여(4시간 이상) 시 5% 할인이 적용되며, 8시간 이상은 별도 요금제를 적용합니다.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-number">04</span>
+                            <h3>취소 및 변경 정책</h3>
+                        </div>
+                        <p>예약 48시간 전 취소 시 전액 환불, 24시간 전 취소 시 50% 환불, 당일 취소 및 노쇼는 <strong>환불 불가</strong>입니다. 시간 변경은 예약 시간 12시간 전까지 1회 무료 가능합니다.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-number">05</span>
+                            <h3>시간대별 요금 변동</h3>
+                        </div>
+                        <p>평일 오후 시간대(14:00-18:00)는 이용 수요가 높아 기본 요금의 <strong>120%</strong>가 적용됩니다. 반대로 오전 시간대(09:00-12:00)는 10% 할인된 요금으로 이용 가능합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="container">
+                <h2>이용 조건 FAQ: 자주 오해하는 것들</h2>
+                <p>대부분의 예약 문제는 이 질문들의 답변을 미리 확인하지 않았기 때문입니다.</p>
+                <ul class="faq-list">
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>Q.</span>
+                            <h3>예약 시간 외에 추가 시간이 발생하면 어떻게 되나요?</h3>
+                        </div>
+                        <p class="faq-answer">실제 퇴실 시간이 예약 시간을 초과할 경우, 초과 30분 미만은 30분 요금의 50%, 30분 이상은 전액 시간당 요금이 부과됩니다. 반드시 여유 있는 시간을 예약하는 것이 비용 효율적입니다.</p>
+                    </li>
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>Q.</span>
+                            <h3>예약 시 바로 입실할 수 있나요?</h3>
+                        </div>
+                        <p class="faq-answer">아닙니다. 예약 시간 <strong>10분 전부터</strong> 체크인이 가능하며, 시간 전 입실은 보장되지 않습니다. 공간 준비 및 이전 이용 팀의 퇴실 작업이 필요하기 때문입니다.</p>
+                    </li>
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>Q.</span>
+                            <h3>연장 사용은 어떻게 하나요?</h3>
+                        </div>
+                        <p class="faq-answer">연장은 사용 마감 30분 전까지 공간 관리자에게 요청해야 합니다. 가능 여부는 당일 예약 상황에 따라 달라지며, 추가 요금은 시간당 요금의 150%가 적용됩니다.</p>
+                    </li>
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>Q.</span>
+                            <h3>비가 오거나 날씨가 나쁠 때 예약 취소가 가능한가요?</h3>
+                        </div>
+                        <p class="faq-answer">실내 공간의 특성상 기상 조건으로는 취소가 인정되지 않습니다. 다만, 지진, 홍수 등 풍수해 경보 발효 시에는 전액 환불이 가능하며, 반드시 공식 발표 후 관리자에게 문의해야 합니다.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="content-section">
+            <div class="container">
+                <h2>지역 기반 시간대 선택 전략</h2>
+                <p>마곡 지역의 업무 패턴과 교통 상황을 고려하면 최적의 시간대가 보입니다.</p>
+                <p><strong>점심시간(11:30-13:00)과 퇴근 시간(17:00-19:00)</strong> 피하는 것이 기본입니다. 이 시간대는 지역 내 외부 인력 유입으로 주변이 혼잡해지며, 공간 내부 온도 조절 및 정리 시간이 필요해 실제 사용 효율이 떨어집니다.</p>
+                <p>반면, <strong>오전 10시~12시</strong>는 집중도가 가장 높은 시간대이며, <strong>오후 4시 이후</strong>는 편안한 분위기에서의 회의나 휴식에 적합합니다. 예약 목적에 맞춰 이 구간을 공략하세요.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p><small>&copy; 2024 Magok Hyperpublic Note. 모든 이용 조건은 공간의 공식 안내를 최종 기준으로 합니다.</small></p>
+        </div>
+    </footer>
+</body>
+</html>
